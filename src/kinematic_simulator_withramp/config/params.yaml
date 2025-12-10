@@ -1,0 +1,19 @@
+kinematic_simulator:
+  ros__parameters:
+    kappa_v: 0.05
+    kappa_omega: 0.1
+    sigma_squared: 0.0025
+    dt: 0.1
+    L: 0.3
+    ground_size: 10.0
+    ramp_x: 2.0
+    ramp_y: 0.0 
+    ramp_length: 2.0
+    ramp_width: 1.0
+    ramp_height: 0.5
+    robot_length: 0.5
+    robot_width: 0.3
+    robot_height: 0.1
+    track_length: 0.6
+    track_width: 0.075
+    track_height: 0.05
